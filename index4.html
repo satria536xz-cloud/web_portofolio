@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Foto</title>
+    <link rel="stylesheet" href="css/styles.css">
+   
+</head>
+<body>
+    <div class="gallery">
+        <img class="foto" src="j.jpg" onclick="bukaFoto(this.src)" alt="">
+        <img class="foto" src="IMG20250816123706.jpg" onclick="bukaFoto(this.src)" alt="">
+        <img class="foto" src="IMG20250816123804.jpg" onclick="bukaFoto(this.src)" alt="">
+        <img class="foto" src="DESI OKTA.jpg" onclick="bukaFoto(this.src)" alt="">
+        <img class="foto" src="WhatsApp Image 2026-04-23 at 15.13.47.jpeg" onclick="bukaFoto(this.src)" alt="">
+        <img class="foto" src="WhatsApp Image 2026-04-23 at 14.44.25.jpeg" onclick="bukaFoto(this.src)" alt="">
+       <video controls width="700" height="600" poster="thumbnail.jpg">
+    <source src="WhatsApp Video 2026-04-23 at 14.44.25.mp4" type="video/webm">
+    Video tidak support.
+</video>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="tutupFoto()">
+        <span class="close" onclick="tutupFoto()">&times;</span>
+        <img id="fotoBesar" src="" alt="">
+    </div>
+
+    <script>
+        function bukaFoto(src) {
+            document.getElementById('fotoBesar').src = src;
+            document.getElementById('lightbox').classList.add('active');
+        }
+
+        function tutupFoto() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
